@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Image Gallery</h1>
+    <div class="buttons">
+      <button onclick="filterGallery('all')">All</button>
+      <button onclick="filterGallery('nature')">Nature</button>
+      <button onclick="filterGallery('travel')">Travel</button>
+      <button onclick="filterGallery('friends')">Friends</button>
+    </div>
+  </header>
+
+  <div class="gallery">
+    <!-- Nature -->
+    <div class="image nature">
+      <img src="img/mountains-67517.jpg" alt="Mountains">
+      <div class="caption">Mountains</div>
+    </div>
+    <div class="image nature">
+      <img src="img/forest.jpg" alt="Forest">
+      <div class="caption">Forest</div>
+    </div>
+    
+    <div class="image nature">
+      <img src="img/Desert.jpg" alt="Desert">
+      <div class="caption">Desert</div>
+    </div>
+
+    <!-- Travel -->
+    <div class="image travel">
+      <img src="img/city.jpg" alt="City">
+      <div class="caption">City</div>
+    </div>
+    <div class="image travel">
+      <img src="img/sun.jpg" alt="Beach">
+      <div class="caption">Beach</div>
+    </div>
+
+    <!-- Friends -->
+    <div class="image friends">
+      <img src="img/f1.jpg" alt="Friend 1">
+      <div class="caption">F1</div>
+    </div>
+    <div class="image friends">
+      <img src="img/f2.jpg" alt="Friend 2">
+      <div class="caption">F2</div>
+    </div>
+    <div class="image friends">
+      <img src="img/f3.jpg" alt="Friend 3">
+      <div class="caption">F3</div>
+    </div>
+    <div class="image friends">
+      <img src="img/f4.jpg" alt="Friend 4">
+      <div class="caption">F4</div>
+    </div>
+
+    <div class="image friends">
+      <img src="img/mha.jpg" alt="MHA">
+      <div class="caption">Trio</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
